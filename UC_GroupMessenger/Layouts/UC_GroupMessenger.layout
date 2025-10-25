@@ -1,0 +1,988 @@
+PanelWidgetClass Panel_Background {
+ visible 1
+ color 1 1 1 0.502
+ position 0 0
+ size 1 1
+ halign center_ref
+ valign center_ref
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 0
+ scaled 1
+ style blank
+ {
+  PanelWidgetClass PanelWidget_Left {
+   ignorepointer 1
+   position 0 0
+   size 0.22 1
+   valign center_ref
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    ButtonWidgetClass Button_Accept {
+     color 0.1569 0.1569 0.1569 0.902
+     position 0 0.94655
+     size 1 0.05
+     halign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     scaled 1
+     style Editor
+     "no focus" 0
+     text "#STR_UC_GROUP_MESSAGES_BUTTON_ACCEPT"
+     text_proportion 0.7
+     font "gui/fonts/Metron14"
+     "text color" 0.8745 0.8196 0.6549 1
+    }
+    ButtonWidgetClass Button_Exclude {
+     color 0.1569 0.1569 0.1569 0.902
+     position -0.00034 0.89218
+     size 1 0.05
+     halign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     scaled 1
+     style Editor
+     "no focus" 0
+     text "#STR_UC_GROUP_MESSAGES_BUTTON_EXCLUDE"
+     text_proportion 0.7
+     font "gui/fonts/Metron14"
+     "text color" 0.8745 0.8196 0.6549 1
+    }
+    ButtonWidgetClass Button_Send_Invite {
+     color 0.1569 0.1569 0.1569 0.902
+     position 0.00009 0.83635
+     size 1 0.05
+     halign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     scaled 1
+     style Editor
+     "no focus" 0
+     text "#STR_UC_GROUP_MESSAGES_BUTTON_SEND_INVITE"
+     text_proportion 0.7
+     font "gui/fonts/Metron14"
+     "text color" 0.8745 0.8196 0.6549 1
+    }
+    EditBoxWidgetClass Edit_MessageFindNickName {
+     color 0.5608 0.0706 0.0706 1
+     position -0.0014 0.16665
+     size 0.99722 0.05137
+     halign center_ref
+     valign bottom_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style Editor
+     text "..."
+     "Default text color" 0.8745 0.8196 0.6549 1
+     "exact text" 1
+     font "gui/fonts/etelkatextpro22"
+     "text color" 0.8745 0.8196 0.6549 1
+    }
+    PanelWidgetClass PanelLeftDop {
+     ignorepointer 1
+     color 0.0824 0.0824 0.0824 1
+     position 0 0
+     size 449.08698 53.5253
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     style editor_quad_dark
+     {
+      ButtonWidgetClass ButtonSettings {
+       inheritalpha 0
+       position 1.5859 1.74449
+       size 52.9417 49.7509
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       scaled 1
+       style MainMenu
+       {
+        ImageWidgetClass ImageSettings {
+         clipchildren 1
+         inheritalpha 1
+         ignorepointer 1
+         ignoregloballv 0
+         size 48 48
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         draggable 0
+         imageTexture "{87E341340663B514}UC_GroupMessenger/Layouts/settings.edds"
+         mode blend
+         "src alpha" 1
+         "stretch mode" stretch_w_h
+         "flip u" 0
+         nocache 0
+        }
+       }
+      }
+      ButtonWidgetClass ButtonWidgetInvites {
+       disabled 0
+       inheritalpha 0
+       ignorepointer 0
+       ignoregloballv 0
+       position 63.436 1.5859
+       size 48 50.108
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       scaled 1
+       style MainMenu
+       "no focus" 0
+       {
+        ImageWidgetClass ImageNotify {
+         ignorepointer 1
+         keepsafezone 0
+         position 0.76858 0.84056
+         size 40.482 41.0597
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         scaled 1
+         imageTexture "{C5FEEA04CBE59DEA}UC_GroupMessenger/Layouts/pdanotif_3d_effect.edds"
+         mode blend
+         "src alpha" 1
+         "stretch mode" stretch_w_h
+        }
+       }
+      }
+      ButtonWidgetClass ButtonFriends {
+       inheritalpha 0
+       position 123.421 0.85004
+       size 54.5276 51.0195
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       scaled 1
+       style MainMenu
+       {
+        ImageWidgetClass ImageFriends {
+         clipchildren 1
+         inheritalpha 1
+         ignorepointer 1
+         ignoregloballv 0
+         position 2.45498 1.85233
+         size 65.5591 68.05851
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         draggable 0
+         imageTexture "{35014824C9F45071}UC_GroupMessenger/Layouts/friends_icon_3d_effect.edds"
+         mode blend
+         "src alpha" 1
+         "stretch mode" stretch_w_h
+         "flip u" 0
+         nocache 0
+        }
+       }
+      }
+      ButtonWidgetClass ButtonGChat {
+       inheritalpha 0
+       position 186.856 1.53516
+       size 54.5276 49.5605
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       scaled 1
+       style MainMenu
+       {
+        ImageWidgetClass ImageGChat {
+         clipchildren 1
+         inheritalpha 1
+         ignorepointer 1
+         ignoregloballv 0
+         position 0 -0.0793
+         size 48 48.1586
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         draggable 0
+         imageTexture "{91DF8C4C8BA2415D}UC_GroupMessenger/Layouts/globalchat_3d_effect.edds"
+         mode blend
+         "src alpha" 1
+         "stretch mode" stretch_w_h
+         "flip u" 0
+         nocache 0
+        }
+       }
+      }
+      ButtonWidgetClass ButtonChangeAvatar {
+       inheritalpha 0
+       position 247.209 0.69145
+       size 54.5276 50.3852
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       scaled 1
+       style MainMenu
+       {
+        ImageWidgetClass ImageAvatar {
+         clipchildren 1
+         inheritalpha 1
+         ignorepointer 1
+         ignoregloballv 0
+         color 0.6902 0.5961 0.5961 1
+         size 48 48
+         halign center_ref
+         valign center_ref
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         draggable 0
+         imageTexture "{6BF2B666E4D47F4C}UC_GroupMessenger/Layouts/avatar_3d_effect.edds"
+         mode blend
+         "src alpha" 1
+         "stretch mode" stretch_w_h
+         "flip u" 0
+         nocache 0
+        }
+       }
+      }
+     }
+    }
+    PanelWidgetClass PanelWidgetNotify {
+     visible 0
+     clipchildren 1
+     inheritalpha 0
+     ignorepointer 1
+     keepsafezone 0
+     color 0 0 0 0.7922
+     position 0.1586 50.91
+     size 446.14001 250.65001
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     style editor_selection
+     {
+      WindowWidgetClass WindowWidget0 {
+       visible 1
+       ignorepointer 1
+       color 0.5608 0.0706 0.0706 1
+       position 0.22456 3.38516
+       size 442.95999 247.48
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       style Simple
+       "title visible" 0
+       "text color" 0.8745 0.8196 0.6549 1
+       {
+        TextListboxWidgetClass ListBox_Invites_From_Players {
+         visible 1
+         inheritalpha 1
+         color 0.5608 0.0706 0.0706 1
+         position -0.0012 0.10474
+         size 0.98491 0.86237
+         halign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         scaled 1
+         style Default
+         "no focus" 0
+         "text color" 0.8745 0.8196 0.6549 1
+        }
+        PanelWidgetClass Panel_Caption_Messenger0 {
+         visible 1
+         inheritalpha 0
+         ignorepointer 1
+         color 0.0824 0.0824 0.0824 1
+         position 0.0055 -0.0014
+         size 1.014 0.0949
+         halign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style editor_quad_dark
+         {
+          TextWidgetClass Caption_Messenger0 {
+           ignorepointer 0
+           color 0.8745 0.8196 0.6549 1
+           position 0.00303 -0.04772
+           size 0.98994 1.09543
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           style Normal
+           text "#STR_UC_GROUP_MESSAGES_CAPTION_INVITES_FOR_ME"
+           "text valign" center
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    PanelWidgetClass PanelWidgetSettings {
+     visible 0
+     ignorepointer 1
+     color 0 0 0 0.7922
+     position 0.85 50.91
+     size 446.14001 250.65001
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     style editor_selection
+     {
+      WindowWidgetClass WindowWidget1 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.5608 0.0706 0.0706 1
+       position 2.25194 4.49536
+       size 444.86298 247.48
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       style Simple
+       "no focus" 0
+       "title visible" 0
+       "text color" 0.8745 0.8196 0.6549 1
+       {
+        TextWidgetClass TextWidget0 {
+         ignorepointer 1
+         color 0.8745 0.8196 0.6549 1
+         position 9.8032 36.0594
+         size 217.35001 15.03
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         style Light
+         text "#STR_UC_GROUP_MESSAGES_CAPTION_SETTINGS_SHOWMESSENGE"
+         "text color" 0.8745 0.8196 0.6549 1
+        }
+        TextWidgetClass TextWidget1 {
+         ignorepointer 1
+         color 0.8745 0.8196 0.6549 1
+         position 9.82246 61.1908
+         size 217.35001 15.03
+         hexactpos 1
+         vexactpos 1
+         hexactsize 1
+         vexactsize 1
+         style Light
+         text "#STR_UC_GROUP_MESSAGES_CAPTION_SETTINGS_ANONIMMES"
+         "text color" 0.8745 0.8196 0.6549 1
+        }
+        PanelWidgetClass Panel_Caption_Messenger1 {
+         inheritalpha 0
+         ignorepointer 1
+         color 0.0824 0.0824 0.0824 1
+         position 0.0055 -0.0014
+         size 1.014 0.0949
+         halign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style editor_quad_dark
+         {
+          TextWidgetClass Caption_Messenger1 {
+           visible 1
+           ignorepointer 0
+           color 0.8745 0.8196 0.6549 1
+           position 0.00303 0
+           size 0.98994 1
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           style Normal
+           text "#STR_UC_GROUP_MESSAGES_CAPTION_SETTINGS_WIN"
+           "text valign" center
+          }
+         }
+        }
+        PanelWidgetClass Panel_Caption_Messenger2 {
+         inheritalpha 0
+         ignorepointer 1
+         color 0.0824 0.0824 0.0824 0
+         position 0.0808 0.1151
+         size 0.13135 0.12286
+         halign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style EditorPanel
+         {
+          ImageWidgetClass ImageSettingNotifyOFF {
+           visible 1
+           clipchildren 1
+           ignorepointer 0
+           color 0.5608 0.0706 0.0706 1
+           position -0.1045 0.05
+           size 0.7639 0.5358
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           imageTexture "{FE4B89C717CAD396}UC_GroupMessenger/Layouts/settings_off_circle_only.edds"
+           mode blend
+           "src alpha" 1
+           "stretch mode" stretch_w_h
+           "flip u" 0
+          }
+          ImageWidgetClass ImageSettingNotifyON {
+           visible 0
+           clipchildren 1
+           ignorepointer 0
+           color 0.5608 0.0706 0.0706 1
+           position -0.1045 0.05
+           size 0.7639 0.5358
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           imageTexture "{FE4B89C717CAD396}UC_GroupMessenger/Layouts/settings_off_circle_only.edds"
+           mode blend
+           "src alpha" 1
+           "stretch mode" stretch_w_h
+           "flip u" 1
+          }
+          ButtonWidgetClass ButtonNotifySettingNotify {
+           position -0.11537 0.06434
+           size 0.6987 0.53101
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           style Empty
+           "no focus" 0
+          }
+         }
+        }
+        PanelWidgetClass Panel_Caption_Messenger3 {
+         inheritalpha 0
+         ignorepointer 1
+         color 0.0824 0.0824 0.0824 0
+         position 0.0808 0.2292
+         size 0.13634 0.12286
+         halign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style EditorPanel
+         {
+          ImageWidgetClass ImageSettingAnonimOFF {
+           clipchildren 1
+           ignorepointer 0
+           color 0.5608 0.0706 0.0706 1
+           position -0.1045 -0.0704
+           size 0.7639 0.5358
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           imageTexture "{FE4B89C717CAD396}UC_GroupMessenger/Layouts/settings_off_circle_only.edds"
+           mode blend
+           "src alpha" 1
+           "stretch mode" stretch_w_h
+           "flip u" 0
+          }
+          ImageWidgetClass ImageSettingAnonimON {
+           visible 0
+           clipchildren 1
+           ignorepointer 0
+           color 0.5608 0.0706 0.0706 1
+           position -0.1045 -0.0704
+           size 0.7639 0.5358
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           imageTexture "{FE4B89C717CAD396}UC_GroupMessenger/Layouts/settings_off_circle_only.edds"
+           mode blend
+           "src alpha" 1
+           "stretch mode" stretch_w_h
+           "flip u" 1
+          }
+          ButtonWidgetClass ButtonNotifySettingAnonim {
+           position -0.10464 -0.06303
+           size 0.68894 0.47364
+           halign center_ref
+           valign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           style Empty
+           "no focus" 0
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    PanelWidgetClass PanelWidgetContacts {
+     visible 0
+     ignorepointer 1
+     color 0 0 0 0.7922
+     position 0.85 50.91
+     size 446.14001 479.134
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     style editor_selection
+     {
+      WindowWidgetClass WindowWidget2 {
+       ignorepointer 0
+       color 0.5608 0.0706 0.0706 1
+       size 442.95996 779.50098
+       hexactpos 1
+       vexactpos 1
+       hexactsize 1
+       vexactsize 1
+       style Simple
+       {
+        TextListboxWidgetClass ListBox_Friends {
+         visible 1
+         inheritalpha 0
+         color 0.302 0.302 0.302 1
+         position -0.00054 -0.17227
+         size 0.98895 0.56694
+         halign center_ref
+         valign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style Default
+         "no focus" 0
+         "title visible" 0
+         lines 10
+         "highlight row" 0
+         "text color" 0.8745 0.8196 0.6549 1
+        }
+        PanelWidgetClass Panel_Caption_Messenger4 {
+         inheritalpha 0
+         ignorepointer 1
+         color 0.0824 0.0824 0.0824 1
+         position -0.00143 -0.0014
+         size 1.00014 0.0449
+         halign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         scaled 1
+         style editor_quad_dark
+         {
+          TextWidgetClass Caption_Messenger2 {
+           visible 1
+           ignorepointer 0
+           color 0.8745 0.8196 0.6549 1
+           size 0.98994 1
+           halign center_ref
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 0
+           style Normal
+           text "#STR_UC_GROUP_MESSAGES_CAPTION_CONTACTS"
+           "text valign" center
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  PanelWidgetClass PanelWidget0 {
+   ignorepointer 1
+   color 0 0 0 0.7922
+   position 0.22043 -0.00038
+   size 0.00494 0.99838
+   valign center_ref
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   style editor_selection
+  }
+  PanelWidgetClass Panel_Messages {
+   visible 0
+   color 1 1 1 0.549
+   position 0.11211 0
+   size 0.77422 1
+   halign center_ref
+   valign center_ref
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   scaled 1
+   style blank
+   {
+    ButtonWidgetClass Button_Send_Message {
+     color 0.1569 0.1569 0.1569 0.902
+     position 0.42819 0.00195
+     size 0.1405 0.05193
+     halign center_ref
+     valign bottom_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     scaled 1
+     style Editor
+     "no focus" 0
+     text "#STR_UC_GROUP_MESSAGES_BUTTON_SEND"
+     text_proportion 0.7
+     font "gui/fonts/Metron14"
+     "text color" 0.8745 0.8196 0.6549 1
+    }
+    PanelWidgetClass Panel_Caption_Messenger {
+     inheritalpha 0
+     ignorepointer 1
+     color 0.0824 0.0824 0.0824 1
+     position 0.00025 0
+     size 0.9995 0.05
+     halign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style editor_quad_dark
+     {
+      TextWidgetClass Caption_Messenger {
+       ignorepointer 0
+       color 0.5608 0.0706 0.0706 1
+       position 0.00303 0
+       size 0.98994 1
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       style Normal
+       text "#STR_UC_GROUP_MESSAGES_CAPTION_MESSAGES"
+       "text valign" center
+      }
+     }
+    }
+    EditBoxWidgetClass Edit_Message {
+     color 0.5608 0.0706 0.0706 1
+     position -0.07096 0.00219
+     size 0.85809 0.05137
+     halign center_ref
+     valign bottom_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style Editor
+     "Default text color" 0.8745 0.8196 0.6549 1
+     "exact text" 1
+     font "gui/fonts/etelkatextpro22"
+     "text color" 0.8745 0.8196 0.6549 1
+    }
+    ScrollWidgetClass ScrollWidget_Messages {
+     visible 1
+     inheritalpha 0
+     ignorepointer 0
+     color 0.4627 0.4627 0.4627 0
+     position 0 0.05
+     size 0.99886 0.89546
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style blank
+     "Scrollbar V" 1
+    }
+   }
+  }
+  PanelWidgetClass PanelWidgetChangeAvatar {
+   visible 0
+   ignorepointer 1
+   position 0.00193 -0.00041
+   size 0.77522 0.99732
+   halign right_ref
+   valign center_ref
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass PanelShowAvatar {
+     ignorepointer 1
+     color 0.8745 0.8196 0.6549 1
+     size 0.15568 0.16414
+     halign center_ref
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style editor_selection
+     {
+      ImageWidgetClass ImageShowAvatar {
+       inheritalpha 0
+       ignorepointer 1
+       size 0.95 0.95
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       imageTexture "{6B710DEE539E5AA6}STALKER PHOTO/38.edds"
+       mode blend
+       "src alpha" 1
+       "stretch mode" stretch_w_h
+      }
+     }
+    }
+    PanelWidgetClass PanelButtonLeft {
+     ignorepointer 1
+     position 0.35 -0.002
+     size 0.048 0.071
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style rover_sim_black_2
+     {
+      ButtonWidgetClass ButtonLeft {
+       color 0.8745 0.8196 0.6549 0.0784
+       size 1.006 1
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       style EmptyHighlight
+       {
+        TextWidgetClass TextLeft {
+         ignorepointer 1
+         color 0.5608 0.0706 0.0706 1
+         size 1 0.998
+         halign center_ref
+         valign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style Bold
+         text "<<"
+         "text color" 0.5608 0.0706 0.0706 1
+         "text halign" center
+         "text valign" center
+        }
+       }
+      }
+     }
+    }
+    PanelWidgetClass PanelButtonRight {
+     ignorepointer 1
+     position 0.35 0
+     size 0.048 0.071
+     halign right_ref
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style rover_sim_black_2
+     {
+      ButtonWidgetClass ButtonRight {
+       color 0.8745 0.8196 0.6549 0.0784
+       size 1.006 1
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       style EmptyHighlight
+       {
+        TextWidgetClass TextRight {
+         ignorepointer 1
+         color 0.5608 0.0706 0.0706 1
+         size 1 0.998
+         halign center_ref
+         valign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style Bold
+         text ">>"
+         "text color" 0.5608 0.0706 0.0706 1
+         "text halign" center
+         "text valign" center
+        }
+       }
+      }
+     }
+    }
+    PanelWidgetClass PanelButtonAccept {
+     ignorepointer 1
+     position 0.0022 0.121
+     size 0.1 0.05
+     halign center_ref
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style rover_sim_black_2
+     {
+      ButtonWidgetClass ButtonAccept {
+       color 0.8745 0.8196 0.6549 0.0784
+       size 1.006 1
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       style EmptyHighlight
+       {
+        TextWidgetClass TextRight0 {
+         ignorepointer 1
+         color 0.5608 0.0706 0.0706 1
+         size 0.95964 0.31006
+         halign center_ref
+         valign center_ref
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         style Bold
+         text "#STR_UC_GROUP_MESSAGES_CAPTION_SETTING_AVATAR_ACCEPT"
+         "text color" 0.5608 0.0706 0.0706 1
+         "size to text h" 0
+         "size to text v" 0
+         "text halign" center
+         "text valign" center
+        }
+       }
+      }
+     }
+    }
+    PanelWidgetClass PanelCaption {
+     ignorepointer 1
+     color 0.5608 0.5608 0.5608 1
+     position 0 0.35
+     size 0.2 0.05
+     halign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style rover_sim_black_2
+     {
+      TextWidgetClass SelectAvatarTExt {
+       ignorepointer 1
+       color 0.5608 0.0706 0.0706 1
+       size 1 0.7
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       style Normal
+       text "#STR_UC_GROUP_MESSAGES_CAPTION_SETTING_AVATAR_CAPTION"
+       "text halign" center
+      }
+     }
+    }
+    PanelWidgetClass Panel_Caption_Messenger5 {
+     inheritalpha 0
+     ignorepointer 1
+     color 0.0824 0.0824 0.0824 1
+     position 0.00025 0
+     size 0.9995 0.05
+     halign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style editor_quad_dark
+     {
+      TextWidgetClass Caption_Messenger3 {
+       ignorepointer 0
+       color 0.5608 0.0706 0.0706 1
+       position 0.00303 0
+       size 0.98994 1
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       style Normal
+       text "#STR_UC_GROUP_MESSAGES_CAPTION_SETTING_AVATAR_CAPTION_TOP"
+       "text valign" center
+      }
+     }
+    }
+   }
+  }
+ }
+}

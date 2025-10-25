@@ -1,0 +1,248 @@
+FrameWidgetClass rootFrame {
+ position 0 0
+ size 1 1
+ halign center_ref
+ valign center_ref
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 0
+ {
+  PanelWidgetClass PanelWidget0 {
+   ignorepointer 1
+   position 0 0
+   size 0.95 0.85
+   halign center_ref
+   valign center_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 0
+   vexactsize 0
+   style blank
+   {
+    PanelWidgetClass PanelWidget1 {
+     visible 1
+     disabled 0
+     inheritalpha 0
+     ignorepointer 1
+     keepsafezone 0
+     position 0.016 0.0067
+     size 1.0109 0.9595
+     halign center_ref
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      ImageWidgetClass PanelWidget_Background {
+       ignorepointer 1
+       position -0.02 0
+       size 0.96 0.98
+       halign center_ref
+       valign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       imageTexture "{4DDC1B3D02CA9B6F}Ultima/scripts/4_World/Ultima/UC_KPK/Images/Background5.edds"
+       mode blend
+       "src alpha" 1
+       "stretch mode" stretch_w_h
+       filter 1
+      }
+     }
+    }
+    ImageWidgetClass ImageWidget_Left_Border {
+     ignorepointer 1
+     position 7 0
+     size 47 0.8
+     valign center_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 0
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Border_Left.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ImageWidgetClass ImageWidget_Right_Border {
+     ignorepointer 1
+     position 8 0
+     size 47.5 0.8
+     halign right_ref
+     valign center_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 0
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Border_Right.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ImageWidgetClass ImageWidget_Border_Top {
+     ignorepointer 1
+     position 0 6
+     size 0.8572 42
+     halign center_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 0
+     vexactsize 1
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Border_Top.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ImageWidgetClass ImageWidget_Border_Bottom {
+     ignorepointer 1
+     position 0 7
+     size 0.81 57
+     halign center_ref
+     valign bottom_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 0
+     vexactsize 1
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Border_Bottom.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ImageWidgetClass ImageWidget_Corner_Left_Top {
+     ignorepointer 1
+     position 0 0
+     size 425 290
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Corner_Left_Top.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ImageWidgetClass ImageWidget_Corner_Left_Bottom {
+     visible 1
+     ignorepointer 1
+     position 0 1
+     size 425 290
+     valign bottom_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Corner_Left_Bottom.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ImageWidgetClass ImageWidget_Corner_Right_Top {
+     ignorepointer 1
+     position 0 -1
+     size 425 290
+     halign right_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Corner_Right_Bottom.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ImageWidgetClass ImageWidget_Corner_Right_Bottom {
+     visible 1
+     ignorepointer 1
+     size 425 290
+     halign right_ref
+     valign bottom_ref
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     scaled 0
+     image0 "Ultima/scripts/4_World/Ultima/UC_KPK/Images/Corner_Right_Top.edds"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 0
+    }
+    ButtonWidgetClass ButtonWidget_Left_Panel_Resize {
+     position 0.04 -0.01
+     size 0.02 0.85
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     style Editor
+     text "<<<"
+    }
+    PanelWidgetClass PanelWidget_Left {
+     visible 1
+     ignorepointer 1
+     position 0.06 -0.01
+     size 0.13 0.85
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      TextListboxWidgetClass TextListboxWidget0 {
+       visible 1
+       color 0.5608 0.0706 0.0706 1
+       position 0.00841 0.00262
+       size 0.98318 0.99738
+       halign center_ref
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       style debugUI
+       "title visible" 0
+       font "gui/fonts/etelkatextpro22"
+       "text color" 0.5608 0.0706 0.0706 1
+      }
+     }
+    }
+    PanelWidgetClass PanelWidget_Right {
+     visible 1
+     ignorepointer 1
+     position 0.19 -0.01
+     size 0.77 0.85
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+   }
+  }
+ }
+}

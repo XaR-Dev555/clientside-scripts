@@ -1,0 +1,3 @@
+//	АБВ
+ref TStringArray	UC_KPK_STRING_NEED_ITEM_TO_OPEN_CLASSNAMES	=	{};
+	bool			UC_KPK_BOOL_SHOW_FULL_MENU_IF_USE_HOT_KEY	=	false;

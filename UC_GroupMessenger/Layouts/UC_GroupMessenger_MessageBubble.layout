@@ -1,0 +1,27 @@
+PanelWidgetClass MessageBubble {
+ color 0.3608 0.3608 0.3608 0.6549
+ position 0 0
+ size 0.99803 0.05296
+ style EditorPanel
+ {
+  MultilineTextWidgetClass MessageText {
+   position 0.06776 0.01266
+   size 0.93249 0.35365
+   valign center_ref
+   style None
+   "text color" 0.8745 0.8196 0.6549 1
+  }
+  ImageWidgetClass ImageAvatarChat {
+   ignorepointer 1
+   position 0 0
+   size 0.06556 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   imageTexture "{76DB51107A6557C3}STALKER PHOTO/b_1.edds"
+   mode blend
+   "stretch mode" stretch_w_h
+  }
+ }
+}

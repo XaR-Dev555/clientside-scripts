@@ -1,0 +1,16 @@
+MultilineTextWidgetClass  MultilineTextWidgetClass_Message
+{
+       ignorepointer 1
+       position 0 0
+       size 1 0.05
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+    vexactsize 0
+	"exact text" 1
+	"size to text v" 0
+	wrap 1
+	text ""
+	font "gui/fonts/etelkatextpro22"
+	"text valign" center
+}
